@@ -1,0 +1,2 @@
+Welcome to the Arithmometer wiki!
+An Arithmometer is a calculating machine.In my Arithmometer, I used the user interface for calculating purposes and there staying a currency convert and a data converter also.
